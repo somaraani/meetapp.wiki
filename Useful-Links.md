@@ -3,3 +3,6 @@ https://medium.com/the-crowdlinker-chronicle/best-way-to-structure-your-director
 
 How to make a Wrapper
 https://muffinman.io/blog/simple-javascript-api-wrapper/
+
+NestJs Documentation 
+https://docs.nestjs.com/providers
